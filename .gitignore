@@ -1,0 +1,9 @@
+# File hệ điều hành
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Log
+*.log

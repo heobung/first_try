@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đặt lịch khám bệnh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>Phòng khám Sức Khỏe Việt</h1>
+      <p>Đặt lịch khám bệnh cơ bản</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Thông tin đặt lịch</h2>
+
+      <form id="appointmentForm">
+        <div class="form-group">
+          <label for="fullName">Họ và tên</label>
+          <input type="text" id="fullName" placeholder="VD: Nguyễn Văn A" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Số điện thoại</label>
+          <input type="tel" id="phone" placeholder="VD: 0987654321" required />
+        </div>
+
+        <div class="form-group">
+          <label for="department">Chuyên khoa</label>
+          <select id="department" required>
+            <option value="">-- Chọn chuyên khoa --</option>
+            <option value="Tổng quát">Tổng quát</option>
+            <option value="Tim mạch">Tim mạch</option>
+            <option value="Da liễu">Da liễu</option>
+            <option value="Nhi khoa">Nhi khoa</option>
+            <option value="Tai mũi họng">Tai mũi họng</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Ngày khám</label>
+            <input type="date" id="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="time">Giờ khám</label>
+            <input type="time" id="time" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="note">Ghi chú triệu chứng</label>
+          <textarea id="note" rows="4" placeholder="VD: Đau đầu, sốt nhẹ..."></textarea>
+        </div>
+
+        <button type="submit">Đặt lịch</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h2>Danh sách lịch hẹn</h2>
+        <button id="clearAllBtn" class="danger-btn" type="button">Xóa tất cả</button>
+      </div>
+
+      <div id="appointmentList" class="appointment-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Demo học Git - HTML/CSS/JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

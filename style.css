@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f7fb;
+  color: #222;
+}
+
+.header {
+  background: #0b7dda;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0 0 8px;
+}
+
+.header p {
+  margin: 0;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+  color: #0b5fa5;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccd6e0;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0b7dda;
+}
+
+button {
+  width: 100%;
+  border: none;
+  background: #0b7dda;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #095f9f;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.danger-btn {
+  width: auto;
+  background: #e74c3c;
+  padding: 9px 12px;
+  font-size: 14px;
+}
+
+.danger-btn:hover {
+  background: #c0392b;
+}
+
+.appointment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.appointment-item {
+  border: 1px solid #dce6f0;
+  border-left: 5px solid #0b7dda;
+  border-radius: 10px;
+  padding: 14px;
+  background: #fbfdff;
+}
+
+.appointment-item h3 {
+  margin: 0 0 8px;
+}
+
+.appointment-item p {
+  margin: 5px 0;
+}
+
+.delete-btn {
+  margin-top: 10px;
+  background: #e74c3c;
+  font-size: 14px;
+}
+
+.empty {
+  color: #777;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.footer {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+}
+
+@media (max-width: 800px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
